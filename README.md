@@ -17,7 +17,7 @@ I look after Linux apps I use every day: fixing what annoys me, and making them 
 
 ### What they have in common
 
-- **One-command install** — `bash install.sh` puts the app in your home folder and adds a menu entry. System-wide install is optional.
+- **One-command install** — one script puts the app in your home folder and adds a menu entry. System-wide install is optional.
 - **Bilingual** — README and UI in both English and Chinese.
 - **No account, no server** — install it and use it.
 - **Open source** — GPL-3, same as the originals. Each repository credits the original author and lists what was changed.
